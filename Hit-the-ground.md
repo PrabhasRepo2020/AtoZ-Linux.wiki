@@ -23,6 +23,8 @@ The [Linux kernel](https://www.redhat.com/en/topics/linux/what-is-linux) is the 
 - cd - change directory
 - man <command> - shows the man page of command. very useful to understand the command purpose and usage. Try "man ls". The usage is "man \<command-name\>".
 - mkdir <directory-name> - make a new directory in the current directory
+- rmdir <empty-directory> - command to delete empty directory
+- rmdir -rf <dir-with-contents> - command to delete directory and sub-directories
 - cp \<file/fully-qualifies-path up on file in different directory\> \<destination dir path\>
 
 Watch [this YouTube video](https://youtu.be/IVquJh3DXUA) which is very essential in learning the usage of the above said Linux fundamental commands.
