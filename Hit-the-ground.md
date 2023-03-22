@@ -14,3 +14,15 @@ Shell is nothing but the Command Line Interpreter (CLI) for human users to commu
 
 ### Linux Kernal
 The [Linux kernel](https://www.redhat.com/en/topics/linux/what-is-linux) is the main component of a Linux operating system (OS) and is the core interface between a computer’s hardware and its processes. Linux Kernal is the piece of software that Linus Torvalds contributed as open source and now being used in multiple operating systems including android OS. In nutshell, the Linux Kernal is the interface between user and the hardware controlling the memory, CPU, device drivers and all processes initiated based on the user and application events.
+
+### Basic commands and usage
+
+- ls - list files and directories on the current path (similar to 'dir' command in Windows cmd) 
+- pwd - show the present(/print) working directory
+- clear - clears the screen (similar to 'clr' command in Windows cmd)
+- cd - change directory
+- man <command> - shows the man page of command. very useful to understand the command purpose and usage. Try "man ls". The usage is "man \<command-name\>".
+- mkdir <directory-name> - make a new directory in the current directory
+- cp \<file/fully-qualifies-path up on file in different directory\> \<destination dir path\>
+
+Watch [this YouTube video](https://youtu.be/IVquJh3DXUA) which is very essential in learning the usage of the above said Linux fundamental commands.
