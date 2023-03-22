@@ -7,6 +7,6 @@
 
 1. [Power of Linux](https://github.com/PrabhasRepo2020/AtoZ-Linux/wiki/Power-of-Linux) <br>
 2. [History to know](https://github.com/PrabhasRepo2020/AtoZ-Linux/wiki/Linus-Torvalds---a-must-know-man-behind-the-Linux-OS)  <br>
-3. Hit the ground  <br>
+3. [Hit the ground](https://github.com/PrabhasRepo2020/AtoZ-Linux/wiki/Hit-the-ground)  <br>
 
 </details>
