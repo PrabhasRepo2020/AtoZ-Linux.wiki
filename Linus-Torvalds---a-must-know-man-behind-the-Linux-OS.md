@@ -5,4 +5,4 @@
 - [Watch Linus Torvalds on Ted YouTube channel](https://youtu.be/o8NPllzkFhE)
 - [Read about Linus Torvalds on Wikipedia](https://en.wikipedia.org/wiki/Linus_Torvalds)
 
-![Linus Torvalds at the LinuxCon Europe 2014 in Düsseldorf](https://en.wikipedia.org/wiki/File:LinuxCon_Europe_Linus_Torvalds_03_(cropped).jpg)
+![Linus Torvalds](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.britannica.com%2Fbiography%2FLinus-Torvalds&psig=AOvVaw0ovPdxkRWn-2TCkmz9Rb2-&ust=1679559158014000&source=images&cd=vfe&ved=0CA8QjRxqFwoTCKDGvcmL7_0CFQAAAAAdAAAAABAE)
