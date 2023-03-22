@@ -6,7 +6,8 @@ Please ensure you have a Linux environment to start with. If you have no idea, p
     - Install [Cygwin](https://www.cygwin.com/) on windows which provides functionalities similar to Linux 
     - Install [Git](https://gitforwindows.org/) on your Windows machine which in turn provides Git Bash which is good to start from.
 - If you have Mac book, then open the Terminal window
-- It will be great if you already have access to Linux box or using a Linux OS like Ubuntu or Fedora. 
+- It will be great if you already have access to Linux box (use Putty or your favourite terminal emulator like MobaXterm or Keaterm) or using a Linux OS like Ubuntu or Fedora. 
+- If you have access to cloud, open your linux terminal using the CLI. 
 
 ### Linux shell
 Shell is nothing but the Command Line Interpreter (CLI) for human users to communicate to the  Linux Kernal. The Shell in Linux is nothing but the cmd (Command Prompt) or cmd.exe in Windows. There are multiple types of Shell available and the most preferred is Bourne Again shell (bash) which is more user-friendly than C shell (csh), Bourne shell (sh), Korn shell (ksh) and POSIX shell (sh).
