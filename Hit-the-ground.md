@@ -26,3 +26,5 @@ The [Linux kernel](https://www.redhat.com/en/topics/linux/what-is-linux) is the 
 - cp \<file/fully-qualifies-path up on file in different directory\> \<destination dir path\>
 
 Watch [this YouTube video](https://youtu.be/IVquJh3DXUA) which is very essential in learning the usage of the above said Linux fundamental commands.
+
+Check [the code for day-1](https://github.com/PrabhasRepo2020/AtoZ-Linux/blob/main/day-001.sh) which shall be downloaded as zip or cloned from repo. 
