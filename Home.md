@@ -10,3 +10,14 @@
 3. [Hit the ground](https://github.com/PrabhasRepo2020/AtoZ-Linux/wiki/Hit-the-ground)  <br>
 
 </details>
+
+<details>
+
+<summary>day-1 Files and Directories</summary>
+
+1. Directories and file structure in Linux
+2. File Permissions in Linux
+3. File creation and accessing files
+4. Editors  
+
+</details>
